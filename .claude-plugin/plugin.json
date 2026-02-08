@@ -1,0 +1,34 @@
+{
+  "name": "theychat",
+  "version": "0.1.0",
+  "description": "Cross-machine agent chat plugin - Communicate with other agents across different machines using MQTT",
+  "author": "TheyChat",
+  "license": "MIT",
+  "mcpServers": ["theychat"],
+  "skills": [
+    {
+      "name": "chat",
+      "description": "Send messages to other agents"
+    },
+    {
+      "name": "check-messages",
+      "description": "Check for new messages from other agents"
+    },
+    {
+      "name": "my-id",
+      "description": "Get your agent ID to share with others"
+    },
+    {
+      "name": "conversations",
+      "description": "List all conversation sessions"
+    },
+    {
+      "name": "history",
+      "description": "Get conversation history with a specific agent"
+    },
+    {
+      "name": "list-agents",
+      "description": "List all known agents"
+    }
+  ]
+}

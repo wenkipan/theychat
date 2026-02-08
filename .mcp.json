@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "theychat": {
+      "command": "node",
+      "args": [
+        "/home/wenki/theychat/dist/index.js"
+      ],
+      "disabled": false
+    }
+  }
+}
